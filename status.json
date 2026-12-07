@@ -1,6 +1,6 @@
 {
  "ok": true,
- "checkedAt": "2026-12-07T20:08:02.674Z",
+ "checkedAt": "2026-12-07T20:38:20.423Z",
  "by": "abel",
  "since": "2026-11-21T20:27:15.253Z",
  "checks": [
@@ -9,21 +9,21 @@
    "name": "Website",
    "ok": true,
    "detail": "HTTP 200",
-   "ms": 250
+   "ms": 229
   },
   {
    "id": "signin",
    "name": "Sign-in page",
    "ok": true,
    "detail": "HTTP 200",
-   "ms": 123
+   "ms": 66
   },
   {
    "id": "data",
    "name": "Forms and responses (database)",
    "ok": true,
    "detail": "HTTP 200",
-   "ms": 111
+   "ms": 93
   }
  ],
  "notice": null
